@@ -1,0 +1,28 @@
+directories:
+  output: release
+  buildResources: build
+appId: com.maikon.skjuridico.html.pc.nteste11182318
+productName: SK Jurídico HTML (teste 11182318)
+executableName: SKJuridicoHTML-nteste11182318
+files:
+  - filter:
+      - app/**/*
+      - electron/**/*
+      - package.json
+asar: false
+win:
+  target:
+    - nsis
+    - portable
+  icon: app/icons/icon-512.png
+nsis:
+  oneClick: true
+  perMachine: false
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: SK Jurídico HTML (teste 11182318)
+  artifactName: SKJuridicoHTML-nteste11182318-Instalar.exe
+  include: electron/instalar.nsh
+portable:
+  artifactName: SKJuridicoHTML-nteste11182318-sem-instalar.exe
+electronVersion: 33.2.1
